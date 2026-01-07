@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết thiết bị | InnovationHubTech</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">InnovationHubTech<span>.vn</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Cửa hàng</a>
+            <a href="/views/repairs.html">Sửa chữa</a>
+        </nav>
+        <div id="userNav" class="user-nav"></div>
+    </header>
+
+    <main class="container" style="max-width: 1100px; margin: 40px auto; padding: 0 20px;">
+        <div id="productDetail" class="detail-wrapper" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px;">
+            <p>Đang tải chi tiết thiết bị...</p>
+        </div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProductDetail();
+        });
+    </script>
+</body>
+</html>

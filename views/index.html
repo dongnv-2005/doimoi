@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovationHubTech | Chợ Thiết Bị Cũ Sinh Viên</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">InnovationHubTech<span>.vn</span></a>
+
+        <form class="search-container" id="searchForm">
+            <input type="text" id="searchInput" placeholder="Tìm tên thiết bị, thương hiệu...">
+            <button type="submit">Tìm kiếm</button>
+        </form>
+
+        <div class="header-actions">
+            <nav class="nav-links">
+                <a href="index.html" class="active">Cửa hàng</a>
+                <a href="/views/repairs.html">Sửa chữa</a>
+                <a href="/views/post-product.html" class="btn-post">Đăng bán</a>
+            </nav>
+            
+            <div id="userNav" class="user-nav">
+                <a href="/views/auth.html" class="btn-post-outline" style="color:red;">Đăng nhập</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <h3><i class="fa-solid fa-filter"></i> Bộ lọc sản phẩm</h3>
+            <div class="filter-group">
+                <label>DANH MỤC</label>
+                <select id="categoryFilter">
+                    <option value="">Tất cả thiết bị</option>
+                    <option value="1">Laptop</option>
+                    <option value="2">Điện thoại</option>
+                    <option value="3">Máy tính bảng</option>
+                    <option value="4">Linh kiện & Phụ kiện</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>KHOẢNG GIÁ</label>
+                <select id="priceFilter">
+                    <option value="">Mọi mức giá</option>
+                    <option value="0-5000000">Dưới 5 triệu</option>
+                    <option value="5000000-10000000">5 - 10 triệu</option>
+                    <option value="10000000-20000000">10 - 20 triệu</option>
+                    <option value="20000000">Trên 20 triệu</option>
+                </select>
+            </div>
+        </aside>
+
+        <main>
+            <div class="product-grid" id="productGrid"></div>
+            <div id="pagination" class="pagination"></div>
+        </main>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng điều khiển | InnovationHubTech</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="/views/index.html" class="logo">InnovationHubTech<span>.vn</span></a>
+
+        <div class="user-nav">
+            <span id="userName" style="font-weight: 600; margin-right: 15px;"></span>
+            <button class="btn-post" onclick="logout()" style="background: var(--secondary);">Đăng xuất</button>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <h3>Menu quản lý</h3>
+            <ul class="nav-menu" style="list-style: none;">
+                <li class="menu-item" onclick="window.location.href='index.html'"
+                    style="background: #f1f5f9; margin-bottom: 15px; border: 1px dashed var(--primary);">
+                    <i class="fa-solid fa-house"></i> Quay về Trang chủ
+                </li>
+                <li class="menu-item active" onclick="loadSection('products')">
+                    <i class="fa-solid fa-box"></i> Sản phẩm của tôi
+                </li>
+                <li class="menu-item" onclick="loadSection('repairs')">
+                    <i class="fa-solid fa-wrench"></i> Yêu cầu sửa chữa
+                </li>
+                <li class="menu-item admin-only" onclick="loadSection('users')" style="display: none;">
+                    <i class="fa-solid fa-users"></i> Quản lý người dùng
+                </li>
+            </ul>
+        </aside>
+
+        <main id="mainContent" class="content-area">
+            <div class="card-header">
+                <h2 id="sectionTitle">Sản phẩm của tôi</h2>
+            </div>
+            <div id="sectionBody">
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+
+</html>

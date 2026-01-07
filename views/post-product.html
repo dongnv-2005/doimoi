@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng tin bán máy | InnovationHubTech</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">InnovationHubTech<span>.vn</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Cửa hàng</a>
+            <a href="/views/repairs.html">Sửa chữa</a>
+        </nav>
+        <div id="userNav" class="user-nav"></div>
+    </header>
+
+    <main class="container" style="max-width: 650px; margin: 40px auto; padding: 0 20px;">
+        <a href="index.html" class="back-home-link" style="margin-bottom: 20px; display: inline-block;">
+            <i class="fa-solid fa-arrow-left"></i> Quay lại trang chủ
+        </a>
+
+        <div class="card" style="background: white; padding: 35px; border-radius: 20px; box-shadow: var(--card-shadow);">
+            <h2 style="margin-bottom: 25px; color: var(--secondary);">Đăng bán thiết bị cũ</h2>
+            
+            <form id="postProductForm" style="display: grid; gap: 20px;">
+                <div class="form-group">
+                    <label style="font-weight: 700; display: block; margin-bottom: 8px;">Tên sản phẩm</label>
+                    <input type="text" id="title" required placeholder="Ví dụ: MacBook Air M1 2020" class="form-control" style="width: 100%;">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label style="font-weight: 700; display: block; margin-bottom: 8px;">Giá bán (VNĐ)</label>
+                        <input type="number" id="price" required placeholder="Nhập giá bán..." class="form-control" style="width: 100%;">
+                    </div>
+                    <div class="form-group">
+                        <label style="font-weight: 700; display: block; margin-bottom: 8px;">Tình trạng máy</label>
+                        <select id="status_condition" class="form-control" style="width: 100%;">
+                            <option value="Mới (100%)">Mới (100%)</option>
+                            <option value="Cũ (99%)">Cũ (99%)</option>
+                            <option value="Cũ (95%)">Cũ (95%)</option>
+                            <option value="Cũ (90%)">Cũ (90%)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label style="font-weight: 700; display: block; margin-bottom: 8px;">Danh mục</label>
+                    <select id="category_id" class="form-control" style="width: 100%;">
+                        <option value="1">Laptop</option>
+                        <option value="2">Điện thoại</option>
+                        <option value="3">Máy tính bảng</option>
+                        <option value="4">Linh kiện & Phụ kiện</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label style="font-weight: 700; display: block; margin-bottom: 8px;">Mô tả chi tiết</label>
+                    <textarea id="description" rows="5" placeholder="Mô tả cấu hình, thời gian sử dụng, lỗi nếu có..." class="form-control" style="width: 100%; min-height: 120px;"></textarea>
+                </div>
+
+                <button type="submit" class="btn-auth" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+                    <i class="fa-solid fa-cloud-arrow-up"></i> Đăng tin ngay
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

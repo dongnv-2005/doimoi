@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ sửa chữa | InnovationHubTech</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">InnovationHubTech<span>.vn</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Cửa hàng</a></li>
+            <li><a href="repairs.html">Sửa chữa</a></li>
+        </ul>
+        <div class="user-nav" id="userNav">
+            </div>
+    </header>
+
+    <main class="container">
+        <section class="repair-hero" style="text-align: center; padding: 50px 0;">
+            <h1>Dịch vụ sửa chữa thiết bị sinh viên</h1>
+            <p>Uy tín - Nhanh chóng - Giá sinh viên. Chúng tôi nhận sửa Laptop, Điện thoại, Linh kiện.</p>
+        </section>
+
+        <div class="repair-content" style="display: grid; grid-template-columns: 1fr 400px; gap: 40px; margin-bottom: 50px;">
+            
+            <section class="service-info">
+                <div class="card-header"><h2>Bảng giá tham khảo</h2></div>
+                <div class="service-list" style="display: grid; gap: 15px; margin-top: 20px;">
+                    <div class="service-item" style="display: flex; justify-content: space-between; padding: 15px; border: 1px solid #eee; border-radius: 8px;">
+                        <span>Cài Win & Vệ sinh Laptop</span>
+                        <strong style="color: var(--primary);">150.000đ</strong>
+                    </div>
+                    <div class="service-item" style="display: flex; justify-content: space-between; padding: 15px; border: 1px solid #eee; border-radius: 8px;">
+                        <span>Thay bàn phím Laptop (lấy ngay)</span>
+                        <strong style="color: var(--primary);">350.000đ</strong>
+                    </div>
+                    <div class="service-item" style="display: flex; justify-content: space-between; padding: 15px; border: 1px solid #eee; border-radius: 8px;">
+                        <span>Thay màn hình iPhone</span>
+                        <strong style="color: var(--primary);">400.000đ - 1.200.000đ</strong>
+                    </div>
+                    <div class="service-item" style="display: flex; justify-content: space-between; padding: 15px; border: 1px solid #eee; border-radius: 8px;">
+                        <span>Vấn đề khác</span>
+                        <strong style="color: var(--primary);">Liên hệ báo giá</strong>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="repair-form-box" style="background: white; padding: 30px; border-radius: 16px; box-shadow: var(--card-shadow); height: fit-content;">
+                <h3 style="margin-bottom: 20px;">Gửi yêu cầu sửa chữa</h3>
+                <form id="publicRepairForm" style="display: grid; gap: 15px;">
+                    <div class="form-group">
+                        <label>Loại thiết bị</label>
+                        <input type="text" id="p_deviceType" placeholder="VD: MacBook Air M1" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại</label>
+                        <input type="tel" id="p_contactPhone" placeholder="Để kỹ thuật viên gọi lại" required class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Mô tả tình trạng</label>
+                        <textarea id="p_issueDesc" placeholder="Đồ dùng bị lỗi gì, từ khi nào..." required class="form-control" style="min-height: 100px;"></textarea>
+                    </div>
+                    <button type="submit" class="btn-post" style="width: 100%;">Gửi yêu cầu ngay</button>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
